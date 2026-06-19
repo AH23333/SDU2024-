@@ -1,4 +1,4 @@
-# SDU2024级大二计组课设
+# SDU2024级软件学院软工大二计组课设
 山东大学2024级大二计组课设，该课设验收时间为2026年5月
 
 该项目为参考https://github.com/GraftCopolymer/SDU-computer-structure-course-design学长项目修改完成，但由于quartus8与quartus13的编译机制均有问题，导致项目运行始终有bug
